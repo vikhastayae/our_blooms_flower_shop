@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Bloom</title>
+    <link href="https://fonts.googleapis.com/css?family=Caprasimo:regular" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
+    <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+    <header>       
+        <div class="theme-toggle-btn">
+            <a href="#" class="fas fa-moon" id="moon-icon"></a>
+            <a href="#" class="fas fa-sun" id="sun-icon"></a>
+        </div>
+
+        <input type="checkbox" name="toggler" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+
+        <a href="/" class="logo" data-route-link>Our Blooms</a>
+
+        <nav class="navbar">
+            <a href="#about">about</a>
+            <a href="#gallery">gallery</a>
+            <a href="#custom">custom</a>
+            <a href="#contacts">contacts</a>
+        </nav>
+
+        <div class="icons">
+            <a
+                href="/favorites"
+                class="fas fa-heart favorites-nav-link"
+                id="favorites-link"
+                aria-label="Favorites"
+                data-route-link
+            >
+                <span class="favorites-count" id="favorites-count" aria-hidden="true" hidden>
+                    0
+                </span>
+            </a>
+            <a
+                href="/cart"
+                class="fas fa-shopping-cart cart-nav-link"
+                id="cart-link"
+                aria-label="Shopping cart"
+                data-route-link
+            >
+                <span class="cart-count" id="cart-count" aria-hidden="true" hidden>
+                    0
+                </span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro" id="intro">
+            <div class="name">
+                <h1>Our Blooms</h1>
+            </div>
+
+            <div class="image-container">
+                
+            </div>
+        </section> 
+        
+        <section class="about" id="about">
+            <div class="content">
+                <h2>who we are</h2>
+                <h3>We're Our Blooms and we're here to help you find your floral story</h3>
+            </div>
+
+            <div class="carousel">
+                <div class="carousel-track">
+                    <div class="group">
+                        <div class="card"><img src="./assets/images/carousel7.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel5.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel6.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel1.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel4.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel3.png" alt="flower picture"></div>                    
+                    </div>
+                    <div class="group" aria-hidden="true">
+                        <div class="card"><img src="./assets/images/carousel7.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel5.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel6.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel1.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel4.png" alt="flower picture"></div>
+                        <div class="card"><img src="./assets/images/carousel3.png" alt="flower picture"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="story" id="story">
+                <img src="./assets/images/story.png" alt="owner photo">
+                <div class="content">
+                    <h2>our story</h2>
+                    <h3>Our Blooms was founded in honor of Lily Smith’s loving aunts, Teresa and Beth</h3>
+                    <p>Lily’s journey with flowers began in the heart of Oregon, amidst the flourishing fields of her aunts' flower farm.
+                            It was there, surrounded by the abundance of nature, that she discovered her passion for floral design. From learning 
+                            the names of each bloom to understanding the delicate balance of a bouquet, she absorbed the artistry of flowers like 
+                            the rich Oregon soil.</p>
+
+                    <p>Bloom & Co. is the expression of that lifelong passion, a place where her love for flowers translates into beautifully 
+                        curated arrangements that bring joy and elegance to your spaces.</p>
+                </div>
+        </section>
+
+        <section class="pre-icons">
+            <div class="content">
+                <h2>why choose us?</h2>
+            </div>
+        </section>
+
+
+        <section class="icons-contaier">
+
+            <div class="icons">
+                <img src="./assets/images/free-delivery.png" alt="free-delivery icon" loading="lazy">
+                <div class="info">
+                    <h3>free delivery</h3>
+                    <span>same day</span>
+                </div>
+            </div>
+
+            <div class="icons">
+                <img src="./assets/images/box.png" alt="box icon" loading="lazy">
+                <div class="info">
+                    <h3>3 days returns</h3>
+                    <span>moneyback garantee</span>
+                </div>
+            </div>
+
+            <div class="icons">
+                <img src="./assets/images/postcard.png" alt="postcard icon" loading="lazy">
+                <div class="info">
+                    <h3>free postcards</h3>
+                    <span>with your congrats</span>
+                </div>
+            </div>
+
+            <div class="icons">
+                <img src="./assets/images/camera.png" alt="camera icon" loading="lazy">
+                <div class="info">
+                    <h3>photo before delivery</h3>
+                    <span>whatsapp/telegram</span>
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="content">
+                <h2>latest products</h2>
+            </div>
+            
+            <div class="catalog-toolbar">
+                <label class="catalog-field catalog-search-field" for="product-search">
+                    <span>Search by bouquet or flower</span>
+                    <input
+                        id="product-search"
+                        type="search"
+                        maxlength="100"
+                        placeholder="For example, rose"
+                        autocomplete="off"
+                        disabled
+                    >
+                </label>
+
+                <label class="catalog-field" for="product-sort">
+                    <span>Sort by price</span>
+                    <select id="product-sort" disabled>
+                        <option value="default">Default</option>
+                        <option value="price-asc">Price: low to high</option>
+                        <option value="price-desc">Price: high to low</option>
+                    </select>
+                </label>
+
+                <label class="catalog-field" for="availability-filter">
+                    <span>Availability</span>
+                    <select id="availability-filter" disabled>
+                        <option value="all">All</option>
+                        <option value="in-stock">Only in stock</option>
+                    </select>
+                </label>
+
+                <button
+                    class="btn catalog-reset"
+                    id="catalog-reset"
+                    type="button"
+                    disabled
+                >
+                    Clear
+                </button>
+            </div>
+
+            <p
+                class="catalog-results-count"
+                id="catalog-results-count"
+                aria-live="polite"
+            >
+            </p>
+            <p
+                class="catalog-status"
+                id="catalog-status"
+                role="status"
+                aria-live="polite"
+            >Loading bouquets...</p>
+
+            <p class="catalog-empty" id="catalog-empty" hidden>
+                No bouquets found. Please fill out the form at the bottom of the page to place a custom order
+            </p>
+
+            <div class="catalog-error" id="catalog-error" role="alert" hidden>
+                <p id="catalog-error-message"></p>>
+            </div>
+
+            <div
+                class="box-container"
+                id="product-grid"
+                aria-label="Bouquet catalog"
+            ></div>
+        </section>
+        
+        <dialog
+            class="product-dialog"
+            id="product-dialog"
+            aria-label="Bouquet details"
+        >
+            <button
+                class="product-dialog-close"
+                id="product-dialog-close"
+                type="button"
+                aria-label="Close details"
+            >
+                &times;
+            </button>
+
+            <div id="product-dialog-content"></div>
+        </dialog>
+
+        <section class="gallery favorites" id="favorites" hidden>
+            <div class="content">
+                <h2>Favourites</h2>
+            </div>
+
+            <p
+                class="favorites-storage-notice"
+                id="favorites-storage-notice"
+                role="status"
+                hidden
+            ></p>
+
+            <p
+                class="catalog-status"
+                id="favorites-status"
+                role="status"
+                aria-live="polite"
+            >Loading favourites...</p>
+
+            <p class="catalog-empty" id="favorites-empty" hidden>
+                No favourite bouquets found
+            </p>
+
+            <div
+                class="box-container"
+                id="favorites-grid"
+                aria-label="Избранные букеты"
+            ></div>
+
+            <button class="btn favorites-back-link" type="button" data-route-path="#gallery">
+                Back to the catalog
+            </button>
+        </section>
+
+        <section class="cart-page" id="cart" hidden>
+            <div class="content">
+                <h2>Shopping cart</h2>
+            </div>
+
+            <p
+                class="cart-storage-notice"
+                id="cart-storage-notice"
+                role="status"
+                hidden
+            ></p>
+
+            <p class="catalog-status" id="cart-status" role="status" aria-live="polite">
+                Loading your cart...
+            </p>
+
+            <p class="catalog-empty" id="cart-empty" hidden>
+                Your cart is empty.
+            </p>
+
+            <div class="cart-items" id="cart-items"></div>
+
+            <div class="cart-summary" id="cart-summary" hidden>
+                <p>Items: <span id="cart-quantity">0</span></p>
+                <p>Total: <span id="cart-subtotal">$0.00</span></p>
+            </div>
+
+            <p class="form-status" id="order-status" role="status" aria-live="polite"></p>
+
+            <form id="checkout-form" class="order-form" novalidate hidden>
+                <h3>Delivery details</h3>
+
+                <div class="form-field">
+                    <input
+                        id="order-name"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        minlength="2"
+                        maxlength="60"
+                        required
+                        aria-describedby="order-name-error"
+                        placeholder="Recipient's name"
+                        class="box"
+                    >
+                    <small class="field-error" id="order-name-error" hidden></small>
+                </div>
+
+                <div class="form-field">
+                    <input
+                        id="order-phone"
+                        name="phone"
+                        type="tel"
+                        inputmode="tel"
+                        autocomplete="tel"
+                        maxlength="24"
+                        required
+                        aria-describedby="order-phone-error"
+                        placeholder="Recipient's mobile phone"
+                        class="box"
+                    >
+                    <small class="field-error" id="order-phone-error" hidden></small>
+                </div>
+
+                <div class="form-field">
+                    <label for="fulfillment-method">How would you like to receive your order?</label>
+                    <select
+                        class="box form-control"
+                        id="fulfillment-method"
+                        name="fulfillment"
+                        required
+                        aria-describedby="fulfillment-method-error"
+                    >
+                        <option value="">Select an option</option>
+                        <option value="pickup">Pick up</option>
+                        <option value="delivery">Delivery</option>
+                    </select>
+                    <small class="field-error" id="fulfillment-method-error" hidden></small>
+                </div>
+
+                <div class="form-field" id="delivery-address-field" hidden>
+                    <input
+                        id="delivery-address"
+                        name="address"
+                        type="text"
+                        autocomplete="street-address"
+                        minlength="5"
+                        maxlength="200"
+                        disabled
+                        aria-describedby="delivery-address-error"
+                        placeholder="Delivery address"
+                        class="box"
+                    >
+                    <small class="field-error" id="delivery-address-error" hidden></small>
+                </div>
+
+                <p class="payment-note">Payment is due upon receipt.</p>
+                <button style="width: fit-content;" class="btn" type="submit">Place order</button>
+            </form>
+            
+
+
+            <div class="order-confirmation" id="order-confirmation" role="status" aria-live="polite" hidden></div>
+
+            <button class="btn cart-back-link" type="button" data-route-path="#gallery">
+                Continue shopping
+            </button>
+        </section>
+
+        <section class="custom" id="custom">
+            <div class="craft-box">
+                <div class="content">
+                    <h2>floral installation</h2>
+                    <h3>We create clean, contemporary designs that elevate any environment,
+                        from intimate gatherings to grand events.</h3>
+                </div>
+                <img src="./assets/images/craft1.png" alt="owner photo" loading="lazy">
+            </div>
+
+            <div class="craft-box">
+                <img src="./assets/images/craft2.png" alt="owner photo" loading="lazy">
+                <div class="content">
+                    <h2>native plant arrangements</h2>
+                    <h3>Our selection of locally sourced flora brings natural resilience
+                        and effortless elegance to your home. Whether it’s a private retreat
+                        or a public space, we craft floral experiences that bloom beyond expectations.</h3>
+                </div>
+            </div>
+
+            <div class="craft-box">
+                <div class="content">
+                    <h2>custom floral concepts</h2>
+                    <h3>Your vision, our blooms. We build arrangements that are both personal
+                        and exquisitely simple.</h3>
+                </div>
+                <img src="./assets/images/craft3.png" alt="owner photo" loading="lazy">
+            </div>
+        </section>
+
+        <!-- <section class="table-section">
+            <div class="content">
+                <h2>select the flowers for your composition</h2>
+            </div>
+            <div class="table-responsive-wrapper">
+                <table>
+                    <thead> 
+                        <tr>
+                            <th>Flower name</th>
+                            <th>Variety</th>
+                            <th>Color</th> 
+                            <th>Price</th>
+                            <th>Availability</th>
+                            <th>Add</th>
+                        </tr>
+                    </thead>
+
+                    <tbody> 
+                        <tr>
+                            <td>Rose</td>
+                            <td>Pink Floyd</td>
+                            <td>Bright Pink</td>
+                            <td>$3.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Pink Floyd" id="Pink-Floyd">
+                                    <label for="Pink-Floyd" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Peony</td>
+                            <td>Sarah Bernhardt</td>
+                            <td>White with Pink</td>
+                            <td>$5.00</td>
+                            <td>Coming Soon</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Sarah-Bernhardt" id="Sarah-Bernhardt">
+                                    <label for="Sarah-Bernhardt" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Lily</td>
+                            <td>Oriental Star</td>
+                            <td>White with Pink</td>
+                            <td>$4.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Oriental-Star" id="Oriental-Star">
+                                    <label for="Oriental-Star" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Hydrangea</td>
+                            <td>Blue Sky</td>
+                            <td>Blue</td>
+                            <td>$7.50</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Blue-Sky" id="Blue-Sky">
+                                    <label for="Blue-Sky" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Eustoma</td>
+                            <td>Echo Champagne</td>
+                            <td>Cream</td>
+                            <td>$6.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Echo-Champagne" id="Echo-Champagne">
+                                    <label for="Echo-Champagne" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Alstroemeria</td>
+                            <td>Peruvian Lily</td>
+                            <td>Multicolor</td>
+                            <td>$3.50</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Peruvian-Lily" id="Peruvian-Lily">
+                                    <label for="Peruvian-Lily" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Daisy</td>
+                            <td>Field</td>
+                            <td>White with Yellow</td>
+                            <td>$5.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Field" id="Field">
+                                    <label for="Field" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Vanda Orchid</td>
+                            <td>Blue Magic</td>
+                            <td>Deep Purple</td>
+                            <td>$20.00</td>
+                            <td>Limited Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Blue-Magic" id="Blue-Magic">
+                                    <label for="Blue-Magic" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>King Protea</td>
+                            <td>Arctic Ice</td>
+                            <td>White/Cream</td>
+                            <td>$15.00</td>
+                            <td>Limited Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Arctic-Ice" id="Arctic-Ice">
+                                    <label for="Arctic-Ice" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Gloriosa Lily</td>
+                            <td>Rothschildiana</td>
+                            <td>Red & Yellow</td>
+                            <td>$8.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Rothschildiana" id="Rothschildiana">
+                                    <label for="Rothschildiana" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Carnation</td>
+                            <td>Mini</td>
+                            <td>Red</td>
+                            <td>$1.20</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Mini" id="Mini">
+                                    <label for="Mini" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ranunculus</td>
+                            <td>Cloony Series</td>
+                            <td>Burgundy</td>
+                            <td>$6.00</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Cloony-Series" id="Cloony-Series">
+                                    <label for="Cloony-Series" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Anemone</td>
+                            <td>Mona Lisa</td>
+                            <td>White with Black Center</td>
+                            <td>$16.00</td>
+                            <td>Limited Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Mona-Lisa" id="Mona-Lisa">
+                                    <label for="Mona-Lisa" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Scabiosa</td>
+                            <td>Scoop Series</td>
+                            <td>Lavender</td>
+                            <td>$4.50</td>
+                            <td>In Stock</td>
+                            <td>
+                                <div class="add-checkbox-wrapper">
+                                    <input type="checkbox" name="Scoop-Series" id="Scoop-Series">
+                                    <label for="Scoop-Series" class="custom-checkbox"></label>
+                                </div>                
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3"></td>
+                            <td colspan="3"><button type="submit" value="leave a request" class="btn">leave a request</button>
+                            <button type="reset" value="send message" class="btn">clear all</button></td> 
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+        </section> -->
+
+        <section class="contacts" id="contacts">
+            <div class="content">
+                <h2>Contact us</h2>
+            </div>
+            
+            <div class="row">
+            <form id="contact-form" novalidate>
+                <div class="form-field">
+                    <input
+                        class="box form-control"
+                        id="contact-name"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        minlength="2"
+                        maxlength="60"
+                        required
+                        aria-describedby="contact-name-error"
+                        placeholder="Enter your name"
+                        class="box"
+                    >
+                    <small class="field-error" id="contact-name-error" hidden></small>
+                </div>
+
+                <div class="form-field">
+                    <input
+                        class="box form-control"
+                        id="contact-phone"
+                        name="phone"
+                        type="tel"
+                        inputmode="tel"
+                        autocomplete="tel"
+                        maxlength="24"
+                        required
+                        aria-describedby="contact-phone-error"
+                        placeholder="Enter your mobile phone"
+                        class="box"
+                    >
+                    <small class="field-error" id="contact-phone-error" hidden></small>
+                </div>
+
+                <div class="form-field">
+                    <input
+                        class="box form-control"
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        maxlength="254"
+                        required
+                        aria-describedby="contact-email-error"
+                        placeholder="Enter your email"
+                        class="box"
+                    >
+                    <small class="field-error" id="contact-email-error" hidden></small>
+                </div>
+
+                <div class="form-field">
+                    <textarea
+                        class="box form-control"
+                        id="contact-description"
+                        name="description"
+                        minlength="10"
+                        maxlength="1000"
+                        rows="6"
+                        required
+                        aria-describedby="contact-description-error"
+                        placeholder="Describe your composition or request"
+                        class="box"
+                    ></textarea>
+                    <small class="field-error" id="contact-description-error" hidden></small>
+                </div>
+
+                <label class="event-checkbox" for="event-decoration">
+                    <input
+                        id="event-decoration"
+                        name="eventDecoration"
+                        type="checkbox"
+                    >
+                    Event decoration
+                </label>
+
+                <button class="btn" type="submit">Send inquiry</button>
+                <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+
+                <div class="image">
+                    <img src="./assets/images/tulip.png" alt="tulip photo" loading="lazy">
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-col">
+                    <h3>Our Blooms</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#custom">Custom Orders</a></li>
+                        <li><a href="#contacts">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Track Your Order</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                <h3>Explore More</h3>
+                    <ul>
+                        <li><a href="#">Our Floral Blog</a></li>
+                        <li><a href="#">Flower Care Tips</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Corporate Services</a></li>
+                        <li><a href="#">Wedding & Events</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="footer-col">
+                    <h3>Stay in Bloom</h3>
+                    <p>Sign up for exclusive offers, floral tips, and seasonal updates!</p>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col">
+                    <p>&#169; 2026 Our Blooms. All Rights Reserved.</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="fa-brands fa-facebook"></a>
+                    <a href="#" class="fa-brands fa-instagram"></a>
+                    <a href="#" class="fa-brands fa-twitter"></a>
+                    <a href="#" class="fa-brands fa-youtube"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
