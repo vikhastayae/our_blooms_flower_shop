@@ -56,6 +56,7 @@ python server\app.py
 Откройте сайт:
 http://127.0.0.1:5000/
 Остановить сервер можно сочетанием Ctrl+C в окне PowerShell.
+```
 
 ## API
 - GET /api/products — возвращает каталог букетов в формате JSON.
