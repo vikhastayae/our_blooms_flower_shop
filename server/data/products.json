@@ -1,0 +1,119 @@
+[
+  {
+    "id": "spring-blush",
+    "name": "Spring Blush",
+    "basePrice": 15.99,
+    "discountPercent": 10,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Rose", "quantity": 5 },
+      { "flower": "Eucalyptus", "quantity": 3 }
+    ],
+    "description": "A soft pink bouquet with fresh greenery.",
+    "image": "./assets/images/flower1.webp"
+  },
+  {
+    "id": "lavender-dream",
+    "name": "Lavender Dream",
+    "basePrice": 18.5,
+    "discountPercent": 0,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Lisianthus", "quantity": 5 },
+      { "flower": "Lavender", "quantity": 4 }
+    ],
+    "description": "A calm bouquet in gentle lavender shades.",
+    "image": "./assets/images/flower2.webp"
+  },
+  {
+    "id": "golden-hour",
+    "name": "Golden Hour",
+    "basePrice": 21,
+    "discountPercent": 15,
+    "availability": "limited",
+    "composition": [
+      { "flower": "Sunflower", "quantity": 3 },
+      { "flower": "Rose", "quantity": 5 }
+    ],
+    "description": "Warm yellow and peach flowers for a bright occasion.",
+    "image": "./assets/images/flower3.webp"
+  },
+  {
+    "id": "peony-cloud",
+    "name": "Peony Cloud",
+    "basePrice": 24.99,
+    "discountPercent": 0,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Peony", "quantity": 7 },
+      { "flower": "Eucalyptus", "quantity": 3 }
+    ],
+    "description": "A lush bouquet of peonies with eucalyptus.",
+    "image": "./assets/images/flower4.webp"
+  },
+  {
+    "id": "wildflower-meadow",
+    "name": "Wildflower Meadow",
+    "basePrice": 17.25,
+    "discountPercent": 10,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Daisy", "quantity": 5 },
+      { "flower": "Alstroemeria", "quantity": 5 }
+    ],
+    "description": "A cheerful, natural-looking mix of seasonal flowers.",
+    "image": "./assets/images/flower5.webp"
+  },
+  {
+    "id": "rose-romance",
+    "name": "Rose Romance",
+    "basePrice": 29.99,
+    "discountPercent": 20,
+    "availability": "limited",
+    "composition": [
+      { "flower": "Rose", "quantity": 11 },
+      { "flower": "Gypsophila", "quantity": 2 }
+    ],
+    "description": "Classic roses arranged for a romantic gesture.",
+    "image": "./assets/images/flower6.webp"
+  },
+  {
+    "id": "garden-party",
+    "name": "Garden Party",
+    "basePrice": 22.75,
+    "discountPercent": 0,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Ranunculus", "quantity": 5 },
+      { "flower": "Daisy", "quantity": 4 }
+    ],
+    "description": "A colorful garden-inspired bouquet.",
+    "image": "./assets/images/flower7.webp"
+  },
+  {
+    "id": "white-elegance",
+    "name": "White Elegance",
+    "basePrice": 26.5,
+    "discountPercent": 10,
+    "availability": "out-of-stock",
+    "composition": [
+      { "flower": "Lily", "quantity": 5 },
+      { "flower": "Rose", "quantity": 5 }
+    ],
+    "description": "An elegant arrangement of white flowers.",
+    "image": "./assets/images/flower8.webp"
+  },
+  {
+    "id": "sunset-bouquet",
+    "name": "Sunset Bouquet",
+    "basePrice": 19.99,
+    "discountPercent": 5,
+    "availability": "in-stock",
+    "composition": [
+      { "flower": "Rose", "quantity": 4 },
+      { "flower": "Carnation", "quantity": 5 }
+    ],
+    "description": "A warm-colored bouquet inspired by an evening sunset.",
+    "image": "./assets/images/flower9.webp"
+  }
+]
